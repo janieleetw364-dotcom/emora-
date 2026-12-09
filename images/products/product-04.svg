@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125">
+<rect width="900" height="1125" fill="#e6ddd5"/>
+<rect x="55" y="55" width="790" height="1015" fill="none" stroke="#f8f4ef" stroke-width="3"/>
+<path d="M450 220 C450 220 320 360 320 485 C320 585 385 650 450 700 C515 650 580 585 580 485 C580 360 450 220 450 220Z" fill="none" stroke="#a67d61" stroke-width="13"/>
+<path d="M450 315 L470 385 L540 405 L470 430 L450 500 L430 430 L360 405 L430 385Z" fill="#f7f0e9" stroke="#b99c83" stroke-width="5"/>
+<circle cx="450" cy="220" r="26" fill="#f7f0e9" stroke="#a67d61" stroke-width="6"/>
+<text x="450" y="970" text-anchor="middle" font-family="Georgia" font-size="28" letter-spacing="9" fill="#806957">EMORA</text>
+<text x="450" y="1015" text-anchor="middle" font-family="Arial" font-size="15" letter-spacing="5" fill="#9a8574">THE STARDUST</text>
+</svg>
